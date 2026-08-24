@@ -1,0 +1,46 @@
+Mapeamento das imagens reais usadas no site (copiadas de C:\Users\Kavicom\Desktop\Dr Jenifer\FOTOS):
+
+REGRA USADA
+- Arquivos com título "ANTES E DEPOIS ..." -> usados APENAS na seção "Resultados" (antes e depois).
+- Arquivos com título objetivo (ex.: "BOTOX.png", "PREENCHIMENTO LABIAL.png") -> usados APENAS
+  nos cards da seção "Tratamentos" (mostrar o procedimento).
+
+RETRATOS
+- dra-jenifer-hero.jpg       -> Hero ("Início") — retrato principal
+- dra-jenifer-sobre.jpg      -> Seção "Sobre" (exibido em preto e branco via CSS)
+- dra-jenifer-emocional.jpg  -> "Chamada Emocional" (também reaproveitada como 6ª publicação no grid do Instagram)
+
+TRATAMENTOS (card, seção "Tratamentos")
+Todas normalizadas para o mesmo canvas 1000x1250px (proporção 4:5) com fundo preto sólido,
+para que os 4 cards fiquem com exatamente o mesmo tamanho visual — sem letterbox irregular.
+- tratamento-botox.jpg                       <- FOTOS\BOTOX.png (já tinha fundo preto)
+- tratamento-preenchimento-labial.jpg        <- FOTOS\PREENCHIMENTO LABIAL.png (já tinha fundo preto)
+- tratamento-bioestimulador-corporal.jpg     <- FOTOS\BIOESTIMULADOR DE COLAGENO.png (já tinha fundo preto)
+- tratamento-harmonizacao-facial.jpg         <- FOTOS\ANTES E DEPOIS ARMONIZAÇÃO FACIAL.png
+  (esta era a única com fundo branco — o fundo foi editado digitalmente para preto sólido,
+  igualando ao estilo das outras três. Se um dia surgir uma versão "HARMONIZAÇÃO FACIAL.png"
+  no mesmo estilo das outras, pode substituir esta por ela.)
+
+RESULTADOS (seção "Resultados" — imagens de antes/depois prontas, cada uma linkando para a
+publicação/reel correspondente no Instagram quando o link foi fornecido)
+- resultado-botox.jpg                     <- FOTOS\ANTES E DEPOIS BOTOX.png                    (sem link de reel específico — linka para o perfil)
+- resultado-preenchimento-labial.jpg      <- FOTOS\ANTES E DEPOIS PREENCHIMENTO LABIAL.png
+- resultado-bioestimulador-corporal.jpg   <- FOTOS\ANTES E DEPOIS BIOESTIMULADOR DE COLAGENO.png
+- resultado-harmonizacao-facial.jpg       <- FOTOS\ANTES E DEPOIS ARMONIZAÇÃO FACIAL.png (fundo branco original, mantido nesta seção)
+
+INSTAGRAM (grid de 6 publicações)
+- instagram-1.jpg, instagram-2.jpg, instagram-3.jpg -> linkam para os reels específicos informados
+- instagram-4.jpg, instagram-5.jpg                    -> linkam para o perfil (sem reel específico)
+- dra-jenifer-emocional.jpg (reaproveitada)            -> linka para o perfil
+
+TODAS as imagens foram recomprimidas para JPEG (originais eram PNG muito pesados, ~21MB no
+total) para carregar rápido no celular. Pasta inteira hoje soma ~1,4MB.
+
+IMPORTANTE
+- dra-jenifer-hero.jpg, dra-jenifer-sobre.jpg e dra-jenifer-emocional.jpg são imagens
+  geradas por IA (não são fotografias reais da Dra. Jenifer). Antes de publicar o site
+  para o público, confirme com a biomédica se ela aprova o uso dessas imagens como
+  representação visual dela no site — o ideal é substituí-las por fotos reais assim
+  que possível.
+- Todas as demais imagens (tratamentos, antes/depois, publicações do Instagram) são
+  fotografias e materiais reais da clínica, com marca/logo já aplicados no design.
